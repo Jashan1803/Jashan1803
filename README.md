@@ -1,6 +1,6 @@
  Hi, I’m Jashan Malhotra 👋
 
-### Software Engineer & Data Scientist | M.Tech @ IIT Patna
+### Software Engineer + Data Enthusiast | M.Tech @ IIT Patna
 I bridge the gap between robust software engineering and data-driven insights. Currently pursuing my M.Tech in Big Data and Blockchain, I specialize in building scalable data pipelines, automated reporting systems, and AI-integrated applications.
 
 —
@@ -34,9 +34,6 @@ I bridge the gap between robust software engineering and data-driven insights. C
 —
 
 “Turning raw data into actionable intelligence, one commit at a time.”
-
-🌐 Socials:
-LinkedIn email
 
 💻 Tech Stack:
 C++ HTML5 Python OpenStack Azure Google Cloud Jira Arduino
